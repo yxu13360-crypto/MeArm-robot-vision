@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local camera credentials and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime snapshots and local artefacts
+snapshots/
+*.log
+
+# Build and temporary directories
+.arduino-build/
+.tmp/
+
+# Editors / operating system
+.idea/
+.DS_Store
+Thumbs.db
